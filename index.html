@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Misha AI — локальный ИИ-помощник</title>
+  <meta name="description" content="Misha AI — настольное приложение с локальной нейросетью, голосовым режимом и режимом размышления.">
+  <style>
+    :root { color-scheme: dark; --bg:#0b100f; --panel:#151e1a; --line:rgba(190,208,196,.18); --text:#edf3ee; --muted:#91a198; --accent:#b9e36a; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); }
+    main { width:min(980px,calc(100% - 32px)); margin:auto; padding:56px 0 80px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:28px; border-bottom:1px solid var(--line); }
+    .brand { font-size:22px; font-weight:800; }
+    .price { color:var(--accent); font-size:14px; font-weight:800; }
+    h1 { max-width:760px; margin:52px 0 18px; font-size:52px; line-height:1.05; letter-spacing:0; }
+    .lead { max-width:680px; color:var(--muted); font-size:18px; line-height:1.7; }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:36px 0; }
+    .card { min-height:150px; border:1px solid var(--line); border-radius:8px; background:var(--panel); padding:20px; }
+    .card h2 { margin:0 0 8px; font-size:16px; }
+    .card p { margin:0; color:var(--muted); line-height:1.55; }
+    .plan { display:flex; align-items:center; justify-content:space-between; gap:20px; border:1px solid var(--line); border-radius:8px; padding:22px; background:var(--panel); }
+    .plan strong { font-size:24px; }
+    .plan span { color:var(--muted); }
+    footer { margin-top:48px; color:var(--muted); font-size:12px; }
+    @media(max-width:720px){ h1{font-size:38px}.grid{grid-template-columns:1fr}.plan{align-items:flex-start;flex-direction:column} }
+  </style>
+</head>
+<body>
+  <main>
+    <header><div class="brand">Misha AI</div><div class="price">Misha AI Pro · 100 ₽ / месяц</div></header>
+    <h1>Локальный ИИ-помощник для общения и программирования</h1>
+    <p class="lead">Misha AI работает с локальной моделью через Ollama, сохраняет историю и поддерживает голосовой режим. Бесплатная версия доступна пользователям приложения.</p>
+    <section class="grid">
+      <article class="card"><h2>Код и задачи</h2><p>Помощь с анализом, объяснением и созданием программного кода.</p></article>
+      <article class="card"><h2>Режим размышления</h2><p>Настраиваемое поведение для коротких и подробных ответов.</p></article>
+      <article class="card"><h2>Локальная работа</h2><p>Данные чатов и модель остаются на компьютере пользователя.</p></article>
+    </section>
+    <section class="plan"><div><strong>Misha AI Pro</strong><br><span>Расширенный режим работы и улучшенные возможности кода</span></div><div class="price">100 ₽ / месяц</div></section>
+    <footer>Misha AI · Desktop application · Подписка и оплата добавляются с подтверждением платёжным провайдером.</footer>
+  </main>
+</body>
+</html>
