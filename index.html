@@ -21,6 +21,7 @@
     nav { display:flex; align-items:center; gap:24px; color:var(--muted); font-size:13px; }
     nav a { color:inherit; text-decoration:none; }
     .download-small { border:1px solid var(--line); border-radius:8px; padding:9px 13px; color:var(--text)!important; background:var(--surface); }
+    .docs-button { display:inline-flex; align-items:center; min-height:38px; padding:0 12px; border:1px solid var(--line); border-radius:8px; color:var(--text)!important; background:var(--surface); font-weight:750; }
     .hero { min-height:650px; display:grid; grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr); align-items:center; gap:56px; }
     .eyebrow { display:inline-flex; align-items:center; gap:8px; color:var(--accent); font-size:12px; font-weight:750; text-transform:uppercase; }
     .eyebrow::before { content:""; width:24px; height:1px; background:var(--accent); }
@@ -43,15 +44,15 @@
     .footer-links { display:flex; flex-wrap:wrap; gap:14px; }
     footer a { color:inherit; }
     footer a:hover { color:var(--text); }
-    @media(max-width:860px){nav a:not(.download-small){display:none}.hero{grid-template-columns:1fr;padding:54px 0}.mockup{min-height:420px}.mockup-body{height:364px}.features{grid-template-columns:1fr}.plan{grid-template-columns:1fr}.plan-price{text-align:left}h1{font-size:48px}.section-head{display:block}.section-head p{margin-top:0}}
-    @media(max-width:520px){main{width:min(100% - 24px,1120px)}h1{font-size:38px}.hero-actions{align-items:stretch;flex-direction:column}.mockup{min-height:360px}.mockup-body{grid-template-columns:92px 1fr;height:304px}.mock-chat{padding:34px 14px}.lead{font-size:16px}.section{padding:58px 0}.plan{padding:20px}footer{align-items:flex-start;flex-direction:column;justify-content:center;gap:12px;padding:24px 0}}
+    @media(max-width:860px){nav a:not(.download-small):not(.docs-button){display:none}.hero{grid-template-columns:1fr;padding:54px 0}.mockup{min-height:420px}.mockup-body{height:364px}.features{grid-template-columns:1fr}.plan{grid-template-columns:1fr}.plan-price{text-align:left}h1{font-size:48px}.section-head{display:block}.section-head p{margin-top:0}}
+    @media(max-width:520px){main{width:min(100% - 24px,1120px)}nav{gap:8px}.docs-button{padding:0 8px;font-size:12px}h1{font-size:38px}.hero-actions{align-items:stretch;flex-direction:column}.mockup{min-height:360px}.mockup-body{grid-template-columns:92px 1fr;height:304px}.mock-chat{padding:34px 14px}.lead{font-size:16px}.section{padding:58px 0}.plan{padding:20px}footer{align-items:flex-start;flex-direction:column;justify-content:center;gap:12px;padding:24px 0}}
   </style>
 </head>
 <body>
     <main>
     <header>
       <div class="brand"><span class="brand-mark">M</span>Misha AI</div>
-      <nav><a href="#features">Возможности</a><a href="#pro">Подписка</a><a class="download-small" href="https://github.com/gengrek/misha-ai-installer/releases/download/v1.0.0/misha-ai-lite.1.0.0.exe">Скачать</a></nav>
+      <nav><a href="#features">Возможности</a><a href="#pro">Подписка</a><a class="docs-button" href="docs.html">Документация</a><a class="download-small" href="https://github.com/gengrek/misha-ai-installer/releases/download/v1.0.0/misha-ai-lite.1.0.0.exe">Скачать</a></nav>
     </header>
 
     <section class="hero">

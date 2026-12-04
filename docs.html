@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Документы и контакты проекта Misha AI.">
+  <title>Документация — Misha AI</title>
+  <style>
+    :root { color-scheme:dark; --bg:#09100d; --surface:#101813; --line:rgba(220,235,225,.14); --text:#edf5ef; --muted:#a9b8ad; --accent:#b7e46a; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(180deg,#0b120e,#09100d); color:var(--text); font:16px/1.6 "Segoe UI",Arial,sans-serif; }
+    main { width:min(820px,calc(100% - 32px)); margin:0 auto; padding:32px 0 64px; }
+    nav { padding-bottom:20px; border-bottom:1px solid var(--line); }
+    a { color:var(--accent); }
+    h1 { margin:38px 0 8px; font-size:clamp(32px,6vw,48px); line-height:1.12; }
+    .intro { color:var(--muted); margin:0 0 28px; }
+    .doc-list { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+    .doc-list li { border-bottom:1px solid var(--line); }
+    .doc-list a { display:flex; flex-direction:column; gap:4px; padding:18px 4px; color:var(--text); text-decoration:none; }
+    .doc-list a:hover strong { color:var(--accent); }
+    .doc-list span { color:var(--muted); font-size:14px; }
+    footer { margin-top:32px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">Misha AI</a></nav>
+    <h1>Документация</h1>
+    <p class="intro">Документы и контакт проекта Misha AI.</p>
+    <ul class="doc-list">
+      <li><a href="privacy.html"><strong>Политика конфиденциальности</strong><span>Какие данные обрабатывает приложение и где они хранятся.</span></a></li>
+      <li><a href="terms.html"><strong>Пользовательское соглашение</strong><span>Условия использования приложения и подписки Misha AI Pro.</span></a></li>
+      <li><a href="https://t.me/Mikhail6900" target="_blank" rel="noopener noreferrer"><strong>Связаться с поддержкой</strong><span>Telegram: @Mikhail6900</span></a></li>
+    </ul>
+    <footer><a href="index.html">На главную</a></footer>
+  </main>
+</body>
+</html>
